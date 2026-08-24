@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>聽雨山房｜WCAG 2.2 檢測練習網站</title>
+  <link rel="stylesheet" href="css/dialog.css">  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">跳到主要內容區</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="brand" href="#top" aria-label="聽雨山房首頁">
+        聽雨山房<span class="brand-seal" aria-hidden="true">雨</span>
+      </h1>
+      <button class="notice-dialog" type="button" data-dialog-open="notice-dialog" title="按下後開啟對話框">
+        複測說明
+      </button>
+  <dialog id="notice-dialog" class="a11y-dialog" data-auto-open aria-modal="true">
+    <div class="a11y-dialog__panel">
+      <h2 id="notice-dialog-title" class="a11y-dialog__title" tabindex="-1" data-dialog-initial-focus>
+        115年度網站無障礙實際檢驗複測第一次<span class="sr-only">對話框</span>
+      </h2>
+  
+      <div id="notice-dialog-description" class="a11y-dialog__content">
+        <p>
+          本次回訓檢測實測等級為：AA。 <br>
+          請採用網站無障礙規範(115.11)版進行檢測。 <br>
+          本頁作為回訓複測用頁，故本頁不使用「網站導覽」並於title中標示(示意用，無須抓)者不驗，意思就是：不用抓缺少「網站導覽」及「title中標示(示意用，無須抓)」這2項，抓這2項在這次測驗裡不計分。
+        </p>
+      </div>
+  
+      <div class="a11y-dialog__actions">
+        <button type="button" class="a11y-dialog__close" data-dialog-close>
+          關閉通知
+        </button>
+      </div>
+  
+    </div>
+  </dialog>
+      <nav id="primary-nav" class="primary-nav" aria-label="主要導覽">
+        <ul>
+          <li><a href="#top" title="(示意用，無須抓)">首頁</a></li>
+          <li><a href="#courses">課程</a></li>
+          <li><a href="#schedule">活動總覽</a></li>
+          <li><a href="#booking">預約</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="開啟主要選單">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <aside class="utility-rail" data-open="false" >
+    <button class="utility-toggle" type="button" aria-expanded="false" aria-label="側邊輔助功能">
+      ≫
+    </button>
+    <ul class="utility-links">
+      <li class="utility-rail-closed"><a href="#schedule"><span class="utility-icon" aria-hidden="true">日</span>活動行事曆</a></li>
+      <li class="utility-rail-closed"><a href="#booking"><span class="utility-icon" aria-hidden="true">簿</span>報名紀錄</a></li>
+      <li class="utility-rail-closed"><a href="#contact"><span class="utility-icon" aria-hidden="true">言</span>聯絡客服</a></li>
+    </ul>
+  </aside>
+
+  <main id="main-content">
+    <section id="top" class="hero" aria-roledescription="輪播" aria-label="近期活動">
+      <div class="carousel" >
+        <div class="carousel-toolbar">
+          <button id="carousel-pause" class="carousel-pause" type="button" aria-label="暫停輪播" aria-pressed="false">
+            ⏸︎
+          </button>
+        </div>
+
+        <div class="carousel-viewport">
+          <div id="carousel-track" class="carousel-track">
+            <figure class="slide is-current">
+              <img src="images/hero-1.svg" alt="秋山雅集2026.11.08聽雨園：茶、樂、器物與山景特展">
+            </figure>
+            <figure class="slide">
+              <img src="images/hero-2.svg" alt="松風琴會2026.11.16清風館：古琴、詩詞與夜色共鳴">
+            </figure>
+            <figure class="slide">
+              <img src="images/hero-3.svg" alt="冬嶺茶席2026.12.06聽雨茶室：一盞暖茶，靜候山雪">
+            </figure>
+            <figure class="slide">
+              <img src="images/hero-4.svg" alt="器物歲時2026.12.20墨香閣：陶、木、金石的日常之美">
+            </figure>
+          </div>
+
+          <button class="carousel-button prev" type="button" aria-label="顯示上一張活動">
+            <span aria-hidden="true">＜</span>
+          </button>
+          <button class="carousel-button next" type="button" aria-label="顯示下一張活動">
+            <span aria-hidden="true">＞</span>
+          </button>
+        </div>
+
+        <!-- <div class="carousel-dots" aria-label="選擇活動圖片">
+          <button class="carousel-dot" type="button" aria-label="顯示第 1 張活動" aria-current="true"></button>
+          <button class="carousel-dot" type="button" aria-label="顯示第 2 張活動"></button>
+          <button class="carousel-dot" type="button" aria-label="顯示第 3 張活動"></button>
+          <button class="carousel-dot" type="button" aria-label="顯示第 4 張活動"></button>
+        </div> -->
+      </div>
+
+      <div class="search-section" role="search">
+        <label class="search-label" for="site-search">搜尋課程、展訊或講座</label>
+        <div class="search-row">
+          <input id="site-search" type="search" autocomplete="off" placeholder="例如：茶道、古琴、器物">
+          <button id="search-button" type="button">
+            <span aria-hidden="true">⌕</span>
+            <span class="sr-only">執行站內搜尋</span>
+          </button>
+        </div>
+        <p id="search-result-count" class="search-result-count">目前顯示 3 項課程。</p>
+      </div>
+    </section>
+
+    <div class="cards-wrap">
+      <section id="courses" class="cards" aria-label="精選課程">
+        <article class="card" data-search="茶道 基礎 茶席 沖泡">
+          <img src="images/card-tea.svg" alt="">
+          <div class="card-body">
+            <h2>茶道基礎課程</h2>
+            <p>從茶葉認識、沖泡技巧到茶席美學，在一盞茶湯中體會專注與從容。</p>
+            <a class="card-link" href="https://www.accupass.com/event/2309290516471260901723" target="_blank" title="查看茶道基礎課程(另開新視窗)">詳情</a>
+          </div>
+        </article>
+
+        <article class="card" data-search="古琴 山水 音律 靜心">
+          <img src="images/card-qin.svg" alt="">
+          <div class="card-body">
+            <h2>古琴與山水心境</h2>
+            <p>以古琴音律對話山水，尋回內心的寧靜與自然的共鳴。</p>
+            <a class="card-link" href="https://event.culture.tw/mocweb/reg/TTCSEC/Detail.init.ctr?actId=50182&utm_source=TTCSEC&utm_medium=index&utm_campaign=50182" target="_blank" title="查看古琴與山水心境課程詳情">詳情</a>
+          </div>
+        </article>
+
+        <article class="card" data-search="器物 陶瓷 美學 生活">
+          <img src="images/card-vase.svg" alt="">
+          <div class="card-body">
+            <h2>器物之美與生活</h2>
+            <p>賞器、識器、用器，探索器物美學如何融入日常生活。</p>
+            <a class="card-link" href="https://jilightmarket.com/%E9%9B%86%E5%85%89%E5%B8%82-x-%E6%A1%83%E5%9C%92%E4%B8%83%E4%B8%83%E8%97%9D%E6%96%87%E7%94%BA%EF%BD%9C%E5%8D%81%E4%B8%80%E6%9C%88%E8%99%9F%E3%80%8A%E5%99%A8%E3%80%8B%E5%93%81%E7%89%8C%E6%8B%9B/" target="_blank" title="查看器物之美與生活課程詳情">詳情</a>
+          </div>
+        </article>
+      </section>
+    </div>
+
+    <section id="schedule" class="section schedule-wrap" aria-labelledby="schedule-heading">
+      <div class="center">
+        <h2 id="schedule-heading" class="section-title">活動總覽</h2>
+        <p class="section-lead">本月課程與場地安排，可左右捲動查看完整時段。</p>
+      </div>
+
+      <div class="schedule-shell">
+        <div class="table-scroll" tabindex="0" aria-label="可水平捲動的活動總覽表">
+          <table class="schedule-table">
+            <caption>十一月活動時程表</caption>
+            <thead>
+              <tr>
+                <th scope="col">區域</th>
+                <th scope="col">場地</th>
+                <th scope="col">週一</th>
+                <th scope="col">週二</th>
+                <th scope="col">週三</th>
+                <th scope="col">週四</th>
+                <th scope="col">週五</th>
+                <th scope="col">週六</th>
+                <th scope="col">週日</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="row-heading" rowspan="3">聽雨園<br>主館</td>
+                <td class="row-heading">山房講堂</td>
+                <td>—</td>
+                <td>茶道基礎<br>10:00–12:00</td>
+                <td>—</td>
+                <td>古琴初階<br>10:00–12:00</td>
+                <td>—</td>
+                <td>山水講座<br>14:00–16:00</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td class="row-heading">墨香閣</td>
+                <td>—</td>
+                <td>—</td>
+                <td>書畫雅集<br>14:00–16:00</td>
+                <td>—</td>
+                <td>文人花藝<br>10:00–12:00</td>
+                <td>—</td>
+                <td>金石賞析<br>14:00–16:00</td>
+              </tr>
+              <tr>
+                <td class="row-heading">聽雨茶室</td>
+                <td>茶席體驗<br>14:00–15:30</td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+                <td>茶席體驗<br>14:00–15:30</td>
+                <td>茶會<br>15:00–17:00</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td class="row-heading" rowspan="2">清風館<br>側館</td>
+                <td class="row-heading">松風教室</td>
+                <td>—</td>
+                <td>詩詞吟詠<br>19:00–21:00</td>
+                <td>—</td>
+                <td>養生導引<br>19:00–20:30</td>
+                <td>—</td>
+                <td>靜心瑜伽<br>09:00–10:30</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td class="row-heading">竹韻工坊</td>
+                <td>—</td>
+                <td>—</td>
+                <td>陶藝入門<br>13:30–16:30</td>
+                <td>—</td>
+                <td>金工體驗<br>13:30–16:30</td>
+                <td>—</td>
+                <td>木作工坊<br>13:30–16:30</td>
+              </tr>
+              <tr>
+                <td class="row-heading">戶外空間</td>
+                <td class="row-heading">聽雨庭園</td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+                <td>戶外茶會<br>09:30–11:30</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">活動如有異動，請以官網公告為準。</p>
+      </div>
+    </section>
+
+    <section id="booking" class="section booking-bg" aria-labelledby="booking-heading">
+      <div class="center">
+        <h2 id="booking-heading" class="section-title">活動預約</h2>
+        <p class="section-lead">選擇報名類型並填寫資料，送出後將開啟確認對話框。</p>
+      </div>
+
+      <div class="tabs">
+        <div role="tablist" aria-label="活動類型">
+          <button id="tab-tea" role="tab" type="button" aria-selected="true" aria-controls="panel-tea"
+            tabindex="0">報名</button>
+          <button id="tab-talk" role="tab" type="button" aria-selected="false" aria-controls="panel-talk"
+            tabindex="-1">講座</button>
+          <button id="tab-workshop" role="tab" type="button" aria-selected="false" aria-controls="panel-workshop"
+            tabindex="-1">工坊</button>
+        </div>
+
+        <div id="panel-tea" role="tabpanel" tabindex="0" aria-labelledby="tab-tea">
+          <form id="booking-form" class="booking-form">
+            <div class="field">
+              <label for="event-name">活動場地</label>
+              <select id="event-name" name="event" required>
+                <option value="">請選擇場地</option>
+                <option>聽雨園主館-山房講堂</option>
+                <option>聽雨園主館-墨香閣</option>
+                <option>聽雨園主館-聽雨茶室</option>
+                <option>清風側館-松風教室</option>
+                <option>清風側館-竹韻工坊</option>
+                <option>戶外空間-聽雨庭園</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="booking-date">參加日期</label>
+              <input id="booking-date" name="date" type="date" required>
+            </div>
+
+            <div class="field">
+              <label for="full-name">姓名</label>
+              <input id="full-name" name="name" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <label for="phone">聯絡電話</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+
+            <div class="field">
+              <label for="people">參加人數</label>
+              <select id="people" name="people" required>
+                <option value="">請選擇人數</option>
+                <option value="1">1 人</option>
+                <option value="2">2 人</option>
+                <option value="3">3 人</option>
+                <option value="4">4 人</option>
+              </select>
+            </div>
+
+            <div class="form-actions">
+              <button class="primary-button" type="submit">送出預約</button>
+            </div>
+          </form>
+          <p id="booking-status" class="status-message" role="alert"></p>
+        </div>
+
+        <div id="panel-talk" role="tabpanel" tabindex="0" aria-labelledby="tab-talk" hidden>
+          <div class="info-panel">
+            <article>
+              <h3>山水與生活講座</h3>
+              <p>從東方自然觀出發，理解空間、器物與生活節奏。</p>
+            </article>
+            <article>
+              <h3>文人花藝講座</h3>
+              <p>以枝葉線條與留白，探索古典花藝的當代表達。</p>
+            </article>
+          </div>
+        </div>
+
+        <div id="panel-workshop" role="tabpanel" tabindex="0" aria-labelledby="tab-workshop" hidden>
+          <div class="info-panel">
+            <article>
+              <h3>陶藝入門工坊</h3>
+              <p>從手捏、修坯到釉色，完成一件日常茶器。</p>
+            </article>
+            <article>
+              <h3>木作工坊</h3>
+              <p>學習基礎手工具操作，製作一只簡約茶盤。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about" class="site-footer">
+    <div class="footer-inner">
+      <section>
+        <h2 class="footer-title">聽雨山房</h2>
+        <p>以傳統文化為根，以自然山水為師，在聽雨山房遇見更從容的自己。</p>
+      </section>
+
+      <section id="contact">
+        <h2 class="footer-title">聯絡資訊</h2>
+        <ul class="footer-list">
+          <li>臺北市士林區雨聲路 168 號</li>
+          <li><a href="tel:+886212345678" title="(示意用，無須抓)">02-1234-5678</a></li>
+          <li><a href="mailto:service@tingyu.example" title="(示意用，無須抓)">service@tingyu.example</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="footer-title">網站資訊</h2>
+        <ul class="footer-list">
+          <li><a href="#top" title="(示意用，無須抓)">隱私權政策</a></li>
+          <li><a href="#top" title="(示意用，無須抓)">服務條款</a></li>
+          <li><a href="#main-content" title="(示意用，無須抓)">網站導覽</a></li>
+        </ul>
+      </section>
+    </div>
+  </footer>
+
+  <dialog id="confirm-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <div class="dialog-inner">
+      <h2 id="dialog-title">確認預約資料</h2>
+      <p id="dialog-description">
+        為確認本人操作，請再次輸入剛才填寫的姓名與聯絡電話。
+      </p>
+
+      <form id="confirm-form" class="dialog-form">
+        <div class="field">
+          <label for="confirm-name">再次輸入姓名</label>
+          <input id="confirm-name" name="confirmName" required>
+        </div>
+        <div class="field">
+          <label for="confirm-phone">再次輸入聯絡電話</label>
+          <input id="confirm-phone" name="confirmPhone" type="tel" required>
+        </div>
+        <p id="confirm-error" class="status-message" role="alert"></p>
+        <div class="dialog-actions">
+          <button id="dialog-cancel" class="secondary-button" type="button">返回修改</button>
+          <button class="primary-button" type="submit">確認送出</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+  <script src="js/dialog.js"></script>
+</body>
+
+</html>
