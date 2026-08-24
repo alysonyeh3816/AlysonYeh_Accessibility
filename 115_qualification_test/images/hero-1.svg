@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#cfd9d4"/><stop offset="1" stop-color="#f2d5b7"/>
+  </linearGradient>
+  <linearGradient id="fog" x1="0" x2="1">
+    <stop offset="0" stop-color="#f7f1e4" stop-opacity=".15"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".65"/>
+    <stop offset="1" stop-color="#f7f1e4" stop-opacity=".12"/>
+  </linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="900" height="520" fill="url(#sky)"/>
+<circle cx="705" cy="110" r="54" fill="#f3dfad" opacity=".75"/>
+<path d="M0 430 L150 250 L240 330 L350 170 L455 310 L560 205 L700 410 Z" fill="#61705e" opacity=".42"/>
+<path d="M0 460 L190 345 L300 420 L425 260 L535 390 L690 295 L900 470 Z" fill="#243c2d" opacity=".76"/>
+<path d="M0 390 C160 350 250 430 405 385 C570 337 690 410 900 350 L900 520 L0 520 Z"
+      fill="#1f3528" opacity=".88"/>
+<path d="M20 360 C200 315 280 395 430 355 C590 310 720 375 880 330"
+      stroke="url(#fog)" stroke-width="48" fill="none" filter="url(#soft)"/>
+<g fill="#16271d" opacity=".9">
+  <path d="M92 390 l22-82 22 82z"/><rect x="111" y="386" width="5" height="50"/>
+  <path d="M760 390 l26-100 26 100z"/><rect x="783" y="386" width="5" height="58"/>
+  <path d="M818 410 l18-72 18 72z"/><rect x="834" y="405" width="4" height="42"/>
+</g>
+<g text-anchor="middle" fill="#2a2118" font-family="'Noto Serif TC','PMingLiU',serif">
+  <text x="450" y="135" font-size="60" font-weight="700" letter-spacing="8">秋山雅集</text>
+  <text x="450" y="198" font-size="26" letter-spacing="3">2026.11.08｜聽雨園</text>
+  <text x="450" y="244" font-size="24" letter-spacing="4">茶、樂、器物與山景特展</text>
+</g>
+<g transform="translate(420 275)" stroke="#6d4e32" fill="none" opacity=".8">
+  <path d="M0 0 H60"/><circle cx="30" cy="0" r="5"/>
+</g>
+</svg>
